@@ -22,7 +22,7 @@ A fully custom 8-bit computer designed and physically built using 74HC-series lo
 
 [Explore the repository](https://github.com/Hyper072/Breadboard-Computer)
 
-## 🎯 Technical Interests
+##  Technical Interests
 
 - Computer Architecture
 - Processor Microarchitecture
@@ -37,13 +37,13 @@ A fully custom 8-bit computer designed and physically built using 74HC-series lo
 - **Hardware Description:** Verilog / SystemVerilog (developing)
 - **Tools:** Git, GitHub, VS Code, Logisim Evolution
 
-## 🚀 Currently Working On
+##  Currently Working On
 
 - Expanding my custom breadboard computer
 - Developing VGA and keyboard interfaces
 - Exploring RTL design and FPGA implementation
 - Deepening my understanding of processor architecture
 
-## 📫 Contact
+##  Contact
 
 - GitHub: [@Hyper072](https://github.com/Hyper072)
