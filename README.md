@@ -47,3 +47,7 @@ A fully custom 8-bit computer designed and physically built using 74HC-series lo
 ##  Contact
 
 - GitHub: [@Hyper072](https://github.com/Hyper072)
+
+- LinkedIn: [Hamza Furkan Coşkun](https://www.linkedin.com/in/hamza-furkan-coskun)
+
+- Email: hamzafurkancoskun072@gmail.com
